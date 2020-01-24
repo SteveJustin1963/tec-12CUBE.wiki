@@ -1,4 +1,4 @@
-Welcome to the tec-12x12x12 wiki!
+Welcome to the tec-12CUBE wiki!
 
 ## Title
 
