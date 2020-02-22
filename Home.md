@@ -28,5 +28,9 @@ Welcome to the tec-12CUBE wiki!
 
 ## References
 
+https://easyeda.com/Serafim59/new-pr-1-1
+
+
+
 ## Iterate, new hypotheses or predictions
 
